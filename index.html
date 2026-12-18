@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Meeting Room</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="foto.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Meeting Room</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#ruangan">Ruangan</a>
+        <a href="#booking">Booking</a>
+        <a href="#jadwal">Daftar Booking</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="home" class="hero">
+        <h2>Booking Ruang Meeting</h2>
+        <p>Pesan ruang rapat dengan mudah, cepat dan praktis.</p>
+        <a href="#booking" class="btn">Booking Sekarang</a>
+    </section>
+
+    <section id="ruangan">
+        <h2>Pilihan Ruang Meeting</h2>
+        <button id="muatRuangan">Muat Data Ruangan</button>
+        <button id="toggleRuangan">Tampilkan / Sembunyikan</button>
+        <p id="statusAjax"></p>
+        <div id="daftarRuangan" class="grid-ruangan"></div>
+    </section>
+
+    <section id="booking">
+        <h2>Formulir Booking Ruangan</h2>
+
+        <form id="formBooking" novalidate>
+
+            <label for="nama">Nama Lengkap *</label>
+            <input type="text" id="nama" required>
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" required>
+
+            <label for="telepon">Nomor Telepon *</label>
+            <input type="tel" id="telepon" required>
+
+            <label for="pilihRuangan">Pilih Ruangan *</label>
+            <select id="pilihRuangan" required>
+                <option value="">-- Pilih Ruangan --</option>
+                <option value="Ruang Classic">Ruang Classic</option>
+                <option value="Ruang Semi Vip">Ruang Semi Vip</option>
+                <option value="Ruang Vip">Ruang Vip</option>
+            </select>
+
+            <label for="tanggal">Tanggal Meeting *</label>
+            <input type="date" id="tanggal" required>
+
+            <label for="jam">Jadwal Meeting *</label>
+            <select id="jam" required>
+                <option value="">-- Pilih Jadwal --</option>
+                <option value="08:00 - 09:00">08:00 - 09:00</option>
+                <option value="09:00 - 10:00">09:00 - 10:00</option>
+                <option value="10:00 - 11:00">10:00 - 11:00</option>
+                <option value="13:00 - 14:00">13:00 - 14:00</option>
+                <option value="14:00 - 15:00">14:00 - 15:00</option>
+            </select>
+
+            <label for="keperluan">Keperluan Meeting</label>
+            <textarea id="keperluan" rows="3"></textarea>
+
+            <button type="submit">Pesan Ruangan</button>
+
+            <p id="pesan" role="status"></p>
+
+        </form>
+    </section>
+
+    <section id="jadwal">
+        <h2>Jadwal dan Daftar Pemesanan</h2>
+
+        <input type="text" id="cari" placeholder="Cari nama atau ruangan...">
+
+        <p id="jumlahData"></p>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama</th>
+                        <th>Email</th>
+                        <th>Telepon</th>
+                        <th>Ruangan</th>
+                        <th>Tanggal</th>
+                        <th>Jam</th>
+                        <th>Keperluan</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelBooking"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Smart Meeting Room</p>
+    <p>Fadhilah Ramadhan | Absen 13</p>
+    <p>Universitas Pamulang Kampus Serang</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

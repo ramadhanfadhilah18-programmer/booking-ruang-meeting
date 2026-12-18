@@ -1,0 +1,20 @@
+[
+    {
+        "nama": "Ruang Classic",
+        "kapasitas": 6,
+        "fasilitas": "AC, WiFi, TV",
+        "jamOperasional": "08.00 - 15.00"
+    },
+    {
+        "nama": "Ruang Semi Vip",
+        "kapasitas": 12,
+        "fasilitas": "AC, WiFi, Proyektor",
+        "jamOperasional": "08.00 - 15.00"
+    },
+    {
+        "nama": "Ruang  Vip",
+        "kapasitas": 20,
+        "fasilitas": "AC, WiFi, Proyektor, Sound System",
+        "jamOperasional": "08.00 - 15.00"
+    }
+]
