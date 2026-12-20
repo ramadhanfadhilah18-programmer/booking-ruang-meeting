@@ -107,7 +107,7 @@ Pastikan tersedia koneksi internet untuk memuat jQuery.
 
 ## Video Tutorial
 
-Link video: MASUKKAN LINK VIDEO DISINI
+https://youtu.be/28i0o-mNMJw
 
 ## Kesimpulan
 
